@@ -1,4 +1,4 @@
-if vim.fn.has("nvim-0.10") ~= 1 then
+if vim.fn.has("nvim-0.12") ~= 1 then
   vim.api.nvim_echo({ { "Your neovim is too old. StellarVim only supports 0.10 and newer.", "ErrorMsg" } }, true, {})
   vim.fn.getchar()
   os.exit(1)
